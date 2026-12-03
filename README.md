@@ -73,8 +73,7 @@ my-react-app/
 1. Clone the repository:
 
 
-   git clone https://github.com/your-username/mini-store-react-tshirt-cart.git
-  
+   git clone  : https://github.com/sohashaikh97/MINI-REACT-PRODUCT-CATALOG.git
 
 2. Open the project folder.
 
